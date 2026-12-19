@@ -2,7 +2,7 @@
 
 use std::{marker::PhantomData, str::FromStr};
 
-use serde::{de, Deserialize, Serialize};
+use serde::{Deserialize, Serialize, de};
 
 use crate::{EQSupported, EngineeringQuantity};
 
@@ -73,10 +73,8 @@ impl<U: EQSupported<U> + FromStr + std::convert::TryFrom<u128> + std::convert::T
 /// <div class="warning">
 /// Available on feature <b>serde</b> only.
 /// </div>
-impl<
-        'de,
-        T: EQSupported<T> + FromStr + std::convert::TryFrom<u128> + std::convert::TryFrom<i128>,
-    > Deserialize<'de> for EngineeringQuantity<T>
+impl<'de, T: EQSupported<T> + FromStr + std::convert::TryFrom<u128> + std::convert::TryFrom<i128>>
+    Deserialize<'de> for EngineeringQuantity<T>
 {
     fn deserialize<D>(deserializer: D) -> Result<Self, D::Error>
     where

@@ -1,7 +1,7 @@
 //! String conversions
 
 use std::{
-    cmp::{min, Ordering},
+    cmp::{Ordering, min},
     fmt::Display,
     str::FromStr,
 };

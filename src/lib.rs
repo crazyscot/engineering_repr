@@ -11,7 +11,7 @@
 use std::cmp::Ordering;
 use std::num::Saturating;
 
-use num_traits::{checked_pow, ConstOne, ConstZero, PrimInt, ToPrimitive};
+use num_traits::{ConstOne, ConstZero, PrimInt, ToPrimitive, checked_pow};
 
 mod string;
 pub use string::{DisplayAdapter, EngineeringRepr};
