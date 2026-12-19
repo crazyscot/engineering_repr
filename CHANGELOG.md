@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0](https://github.com/crazyscot/engineering_repr/compare/v1.1.1...v1.2.0)
+
+### 🏗️ Build, packaging & CI
+
+- Unignore Cargo.lock - ([b164011](https://github.com/crazyscot/engineering_repr/commit/b164011afda101cb75f12b501c36f8b542a9f126))
+- Further lock down github actions - ([7096eb6](https://github.com/crazyscot/engineering_repr/commit/7096eb65da2b80bc7155ebcf1998dbd736ce7bdf))
+- Lock down github actions - ([f65273d](https://github.com/crazyscot/engineering_repr/commit/f65273df10bf92a5105fa7ada88a663388ab9595))
+
+### ⚙️ Miscellaneous Tasks
+
+- *(ci)* Tweak config - ([5fa9256](https://github.com/crazyscot/engineering_repr/commit/5fa925683e4112579e2667aa4b9de9763f62e936))
+- Update ci config - ([fd7e70b](https://github.com/crazyscot/engineering_repr/commit/fd7e70b4c193803f772b88ecfb7f3b887ec645cd))
+- Update to 2024 edition, MSRV 1.85 - ([ccb6561](https://github.com/crazyscot/engineering_repr/commit/ccb656128b1e2ff4199200dce5d28b4053dac44a))
+
+
 ## [1.1.1](https://github.com/crazyscot/engineering_repr/compare/v1.1.0...v1.1.1)
 
 ### ⚙️ Miscellaneous Tasks
