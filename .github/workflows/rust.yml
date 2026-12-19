@@ -97,9 +97,7 @@ jobs:
           # update periodically
           toolchain: nightly-2026-04-30
           components: llvm-tools-preview,rust-src
-      - uses:
-          taiki-e/install-action@a983ca795126a4be4e8a44879ac5c4c3ef66cae1 # v2.65.11
-          # this action is used in multiple places
+      - uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
         with:
           tool: cargo-llvm-cov
           checksum: true
@@ -117,7 +115,7 @@ jobs:
           name: lcov.info
           path: lcov.info
       - name: Send result to codecov
-        uses: codecov/codecov-action@671740ac38dd9b0130fbe1cec585b89eea48d3de # v5.5.2
+        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           #files: lcov.info # not needed, it autodetects
           #verbose: true # not needed
